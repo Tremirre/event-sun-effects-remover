@@ -540,6 +540,10 @@ main {
   transition: filter 0.3s ease;
 }
 
+.artifact-card picture {
+  display: block;
+}
+
 .artifact-card:hover img {
   filter: saturate(1);
 }
